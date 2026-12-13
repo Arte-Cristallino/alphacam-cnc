@@ -1,0 +1,40 @@
+form figura  (descrizione generata da 'acam esporta': non si modifica, il disegno del form resta nel .arb)
+  Caption = post
+  Width = 400.5
+  Height = 236.25
+  PANname  (IMdcText) dentro HOME  pos 66,42 dim 108x18
+  Label1  (ILabelControl) dentro HOME  caption='Nome:'  pos 30,42 dim 36x18
+  Label2  (ILabelControl) dentro HOME  caption='Pan:'  pos 30,66 dim 30x18
+  cambiaPAN  (ICommandButton) dentro HOME  caption='CAMBIA'  pos 306,66 dim 44x24
+  PANdest  (IMdcText) dentro HOME  pos 66,66 dim 210x18
+  dati  (IOptionFrame) dentro HOME  caption='Dati:'  pos 6,96 dim 372x48
+  LX  (IMdcText) dentro dati  pos 30,12 dim 42x16
+  Label3  (ILabelControl) dentro dati  caption='LX:'  pos 6,12 dim 24x12
+  LY  (IMdcText) dentro dati  pos 102,12 dim 42x16
+  Label4  (ILabelControl) dentro dati  caption='LY:'  pos 78,12 dim 24x12
+  LZ  (IMdcText) dentro dati  pos 174,12 dim 42x16
+  Label5  (ILabelControl) dentro dati  caption='LZ:'  pos 150,12 dim 24x12
+  OX  (IMdcText) dentro dati  pos 246,12 dim 42x16
+  Label6  (ILabelControl) dentro dati  caption='OX:'  pos 222,12 dim 24x12
+  OY  (IMdcText) dentro dati  pos 318,12 dim 42x16
+  Label7  (ILabelControl) dentro dati  caption='OY:'  pos 294,12 dim 24x12
+  trigger  (IMdcText) dentro HOME  pos 306,42 dim 42x18
+  OK  (ICommandButton) dentro HOME  caption='OK'  pos 42,156 dim 42x24
+  Label9  (ILabelControl) dentro HOME  caption='COMPILATORE CAD-CAM:'  pos 96,6 dim 180x18
+  MultiPage1  (IMultiPage) dentro figura  pos 0,0 dim 414x234
+  Label11  (ILabelControl) dentro impostazioni  caption='IMPOSTAZIONI:'  pos 132,12 dim 102x18
+  cutlength  (IMdcText) dentro impostazioni  pos 54,114 dim 48x18
+  Label14  (ILabelControl) dentro impostazioni  caption='CUTL:'  pos 18,114 dim 36x18
+  FX  (IMdcText) dentro FILTRO  pos 30,12 dim 30x18
+  FY  (IMdcText) dentro FILTRO  pos 90,12 dim 30x18
+  FZ  (IMdcText) dentro FILTRO  pos 150,12 dim 30x18
+  Label15  (ILabelControl) dentro FILTRO  caption='Z:'  pos 132,12 dim 12x12
+  Label19  (ILabelControl) dentro FILTRO  caption='ARC:'  pos 192,12 dim 30x12
+  ARC  (IMdcText) dentro FILTRO  pos 222,12 dim 30x18
+  Label20  (ILabelControl) dentro FILTRO  caption='Y:'  pos 72,12 dim 18x12
+  Label21  (ILabelControl) dentro FILTRO  caption='X:'  pos 12,12 dim 12x12
+  ANG  (IMdcText) dentro FILTRO  pos 294,12 dim 30x18
+  Label22  (ILabelControl) dentro FILTRO  caption='ANG:'  pos 264,12 dim 30x18
+  SALVA  (ICommandButton) dentro HOME  caption='SALVA IMPOSTAZIONI'  pos 216,156 dim 102x24
+  FILTRO  (IOptionFrame) dentro impostazioni  caption='FILTRO'  pos 18,42 dim 348x48
+  Label23  (ILabelControl) dentro HOME  caption='Trigger:'  pos 258,42 dim 42x18
